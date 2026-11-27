@@ -2,6 +2,4 @@
 
 A new Flutter project.
 
-## Managing posts and notifications efficiently
-
-
+: Discuss how you manage to do the posts and the notification efficiently.
