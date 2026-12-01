@@ -1,4 +1,4 @@
-import 'package:josue_mobprog/widgets/newsfeed_card.dart';
+import 'package:josue_mobprog/widgets/post_card.dart';
 import 'package:material_ui/material_ui.dart'; // Note: usually `package:flutter/material.dart`
 
 class NewsfeedScreen extends StatelessWidget {

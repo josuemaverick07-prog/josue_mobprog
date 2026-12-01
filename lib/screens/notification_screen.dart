@@ -1,4 +1,4 @@
-import 'package:josue_mobprog/widgets/notification.dart';
+import 'package:josue_mobprog/widgets/custom_info.dart';
 import 'package:material_ui/material_ui.dart';
 
 class NotificationScreen extends StatelessWidget {
